@@ -1,60 +1,43 @@
-
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Currency Converter</title>
     <link rel="stylesheet" href="index.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
-</head>
-<body>
+
+  </head>
+  <body>
     <div class="container">
-        <h2>Currency Converter</h2>
-
-        <form>
-            <div class="amount">
-                <p>Enter Amount</p>
-                <input value="100" type="number">
+      <h2>Currency Converter</h2>
+      <form>
+        <div class="amount">
+          <p>Enter Amount</p>
+          <input value="1" type="text" />
+        </div>
+        <div class="dropdown">
+          <div class="from">
+            <p>From</p>
+            <div class="select-container">
+              <img src="https://flagsapi.com/US/flat/64.png" />
+              <select name="from"></select>
             </div>
-
-            <div class="dropdown">
-
-                <div class="from">
-                    <p>From</p>
-                    <div class="from-select">
-                        <img src="https://flagsapi.com/US/flat/64.png" alt="">
-                        <select name="from">
-                            <option value="USD">USD</option>
-                            <option value="INR">INR</option>
-                            <option value="EUR">EUR</option>
-                            <option value="AUD">AUD</option>
-                        </select>
-                    </div>
-                </div>
-
-                <i class="fa-solid fa-arrow-right-arrow-left"></i>
-
-                <div class="to">
-                    <p>To</p>
-                    <div class="to-select">
-                        <img src="https://flagsapi.com/IN/flat/64.png" alt="">
-                        <select name="to">
-                            <option value="USD">USD</option>
-                            <option value="INR" selected>INR</option>
-                            <option value="EUR">EUR</option>
-                            <option value="AUD">AUD</option>
-                        </select>
-                    </div>
-                </div>
-
+          </div>
+          <i class="fa-solid fa-arrow-right-arrow-left"></i>
+          <div class="to">
+            <p>To</p>
+            <div class="select-container">
+              <img src="https://flagsapi.com/IN/flat/64.png" />
+              <select name="to"></select>
             </div>
-
-            <div class="msg">1 USD = 80 INR</div>
-
-            <button>Get Exchange Rate</button>
-        </form>
+          </div>
+        </div>
+        <div class="msg">1USD = 80INR</div>
+        <button>Get Exchange Rate</button>
+      </form>
     </div>
-    <script src="index.js"></script>
-</body>
+    <script src="codes.js"></script>
+    <script src="app.js"></script>
+  </body>
 </html>
